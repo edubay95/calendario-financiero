@@ -163,13 +163,6 @@ SUMMARY:📅Ex-Div – Altria Group\, Inc.
 UID:MO-orange-2026-09-15@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260828
-CATEGORIES:orange
-DESCRIPTION:NextEra Energy\, Inc. (NEE)\nFecha Ex-Dividendo (corte): 2026-08-28
-SUMMARY:📅Ex-Div – NextEra Energy\, Inc.
-UID:NEE-orange-2026-08-28@mi.calendario.financiero.v2
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260921
 CATEGORIES:orange
 DESCRIPTION:Meta Platforms\, Inc. (META)\nFecha Ex-Dividendo (corte): 2026-09-21
@@ -231,13 +224,6 @@ CATEGORIES:orange
 DESCRIPTION:PayPal Holdings\, Inc. (PYPL)\nFecha Ex-Dividendo (corte): 2026-12-04
 SUMMARY:📅Ex-Div – PayPal Holdings\, Inc.
 UID:PYPL-orange-2026-12-04@mi.calendario.financiero.v2
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260828
-CATEGORIES:orange
-DESCRIPTION:Molson Coors Beverage Company (TAP)\nFecha Ex-Dividendo (corte): 2026-08-28
-SUMMARY:📅Ex-Div – Molson Coors Beverage Company
-UID:TAP-orange-2026-08-28@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261029
