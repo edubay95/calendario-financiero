@@ -4,120 +4,120 @@ PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260930
 CATEGORIES:green
-DESCRIPTION:Realty Income Corporation (O)\nFecha de PAGO: 2026-09-30\nCantidad: 200 acciones\nDiv x Acc: 0.2720 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 34.82 EUR\nBruto: 49.74 EUR\nRet. Origen (30.0%): -14.92 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (34.82€) – Realty Income Corporation
+DESCRIPTION:Realty Income Corporation (O)\nFecha de PAGO: 2026-09-30\nCantidad: 200 acciones\nDiv x Acc: 0.2720 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 34.97 EUR\nBruto: 49.95 EUR\nRet. Origen (30.0%): -14.99 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (34.97€) – Realty Income Corporation
 UID:O-green-2026-09-30@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261008
 CATEGORIES:green
-DESCRIPTION:JPMORGAN ETFS (IRELAND) ICAV JP (JEQP.L)\nFecha de PAGO: 2026-10-08\nCantidad: 450 acciones\nDiv x Acc: 0.1869 GBP\n--- Cálculo en EUR (FX: 1.1976) ---\nNETO: 81.59 EUR\nBruto: 100.72 EUR\nRet. Origen (0.0%): -0.00 EUR\nRet. España (dif): -19.14 EUR
-SUMMARY:💵Div (81.59€) – JPMORGAN ETFS (IRELAND) ICAV JP
+DESCRIPTION:JPMORGAN ETFS (IRELAND) ICAV JP (JEQP.L)\nFecha de PAGO: 2026-10-08\nCantidad: 450 acciones\nDiv x Acc: 0.1869 GBP\n--- Cálculo en EUR (FX: 1.1980) ---\nNETO: 81.61 EUR\nBruto: 100.76 EUR\nRet. Origen (0.0%): -0.00 EUR\nRet. España (dif): -19.14 EUR
+SUMMARY:💵Div (81.61€) – JPMORGAN ETFS (IRELAND) ICAV JP
 UID:JEQP.L-green-2026-10-08@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260831
+DTSTART;VALUE=DATE:20261130
 CATEGORIES:green
-DESCRIPTION:Brookfield Asset Management Inc (BAM)\nFecha de PAGO: 2026-08-31\nCantidad: 115 acciones\nDiv x Acc: 0.5020 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 36.95 EUR\nBruto: 52.78 EUR\nRet. Origen (30.0%): -15.84 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (36.95€) – Brookfield Asset Management Inc
-UID:BAM-green-2026-08-31@mi.calendario.financiero.v2
+DESCRIPTION:Brookfield Asset Management Inc (BAM)\nFecha de PAGO: 2026-11-30\nCantidad: 115 acciones\nDiv x Acc: 0.5020 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 37.11 EUR\nBruto: 53.01 EUR\nRet. Origen (30.0%): -15.90 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (37.11€) – Brookfield Asset Management Inc
+UID:BAM-green-2026-11-30@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260915
 CATEGORIES:green
-DESCRIPTION:T. Rowe Price Group\, Inc. (TROW)\nFecha de PAGO: 2026-09-15\nCantidad: 100 acciones\nDiv x Acc: 1.3000 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 83.20 EUR\nBruto: 118.86 EUR\nRet. Origen (30.0%): -35.66 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (83.20€) – T. Rowe Price Group\, Inc.
+DESCRIPTION:T. Rowe Price Group\, Inc. (TROW)\nFecha de PAGO: 2026-09-15\nCantidad: 100 acciones\nDiv x Acc: 1.3000 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 83.56 EUR\nBruto: 119.37 EUR\nRet. Origen (30.0%): -35.81 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (83.56€) – T. Rowe Price Group\, Inc.
 UID:TROW-green-2026-09-15@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261125
 CATEGORIES:green
-DESCRIPTION:Robert Half Inc. (RHI)\nFecha de PAGO: 2026-11-25\nCantidad: 480 acciones\nDiv x Acc: 0.5900 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 181.25 EUR\nBruto: 258.93 EUR\nRet. Origen (30.0%): -77.68 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (181.25€) – Robert Half Inc.
+DESCRIPTION:Robert Half Inc. (RHI)\nFecha de PAGO: 2026-11-25\nCantidad: 480 acciones\nDiv x Acc: 0.5900 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 182.04 EUR\nBruto: 260.05 EUR\nRet. Origen (30.0%): -78.02 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (182.04€) – Robert Half Inc.
 UID:RHI-green-2026-11-25@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261231
 CATEGORIES:green
-DESCRIPTION:Brookfield Asset Management Inc (BAM)\nFecha de PAGO: 2026-12-31\nCantidad: 115 acciones\nDiv x Acc: 0.5020 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 36.95 EUR\nBruto: 52.78 EUR\nRet. Origen (30.0%): -15.84 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (36.95€) – Brookfield Asset Management Inc
+DESCRIPTION:Brookfield Asset Management Inc (BAM)\nFecha de PAGO: 2026-12-31\nCantidad: 115 acciones\nDiv x Acc: 0.5020 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 37.11 EUR\nBruto: 53.01 EUR\nRet. Origen (30.0%): -15.90 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (37.11€) – Brookfield Asset Management Inc
 UID:BAM-green-2026-12-31@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261102
 CATEGORIES:green
-DESCRIPTION:Verizon Communications Inc. (VZ)\nFecha de PAGO: 2026-11-02\nCantidad: 230 acciones\nDiv x Acc: 0.7080 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 104.22 EUR\nBruto: 148.89 EUR\nRet. Origen (30.0%): -44.67 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (104.22€) – Verizon Communications Inc.
+DESCRIPTION:Verizon Communications Inc. (VZ)\nFecha de PAGO: 2026-11-02\nCantidad: 230 acciones\nDiv x Acc: 0.7080 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 104.67 EUR\nBruto: 149.53 EUR\nRet. Origen (30.0%): -44.86 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (104.67€) – Verizon Communications Inc.
 UID:VZ-green-2026-11-02@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261124
 CATEGORIES:green
-DESCRIPTION:Johnson & Johnson (JNJ)\nFecha de PAGO: 2026-11-24\nCantidad: 87 acciones\nDiv x Acc: 1.3400 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 74.61 EUR\nBruto: 106.59 EUR\nRet. Origen (30.0%): -31.98 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (74.61€) – Johnson & Johnson
+DESCRIPTION:Johnson & Johnson (JNJ)\nFecha de PAGO: 2026-11-24\nCantidad: 87 acciones\nDiv x Acc: 1.3400 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 74.94 EUR\nBruto: 107.05 EUR\nRet. Origen (30.0%): -32.12 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (74.94€) – Johnson & Johnson
 UID:JNJ-green-2026-11-24@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261215
 CATEGORIES:green
-DESCRIPTION:Robert Half Inc. (RHI)\nFecha de PAGO: 2026-12-15\nCantidad: 480 acciones\nDiv x Acc: 0.5900 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 181.25 EUR\nBruto: 258.93 EUR\nRet. Origen (30.0%): -77.68 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (181.25€) – Robert Half Inc.
+DESCRIPTION:Robert Half Inc. (RHI)\nFecha de PAGO: 2026-12-15\nCantidad: 480 acciones\nDiv x Acc: 0.5900 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 182.04 EUR\nBruto: 260.05 EUR\nRet. Origen (30.0%): -78.02 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (182.04€) – Robert Half Inc.
 UID:RHI-green-2026-12-15@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260928
 CATEGORIES:green
-DESCRIPTION:Meta Platforms\, Inc. (META)\nFecha de PAGO: 2026-09-28\nCantidad: 25 acciones\nDiv x Acc: 0.5250 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 8.40 EUR\nBruto: 12.00 EUR\nRet. Origen (30.0%): -3.60 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (8.40€) – Meta Platforms\, Inc.
+DESCRIPTION:Meta Platforms\, Inc. (META)\nFecha de PAGO: 2026-09-28\nCantidad: 25 acciones\nDiv x Acc: 0.5250 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 8.44 EUR\nBruto: 12.05 EUR\nRet. Origen (30.0%): -3.62 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (8.44€) – Meta Platforms\, Inc.
 UID:META-green-2026-09-28@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261109
 CATEGORIES:green
-DESCRIPTION:Blackstone Inc. (BX)\nFecha de PAGO: 2026-11-09\nCantidad: 80 acciones\nDiv x Acc: 1.1200 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 57.35 EUR\nBruto: 81.92 EUR\nRet. Origen (30.0%): -24.58 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (57.35€) – Blackstone Inc.
+DESCRIPTION:Blackstone Inc. (BX)\nFecha de PAGO: 2026-11-09\nCantidad: 80 acciones\nDiv x Acc: 1.1200 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 57.59 EUR\nBruto: 82.28 EUR\nRet. Origen (30.0%): -24.68 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (57.59€) – Blackstone Inc.
 UID:BX-green-2026-11-09@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260914
 CATEGORIES:green
-DESCRIPTION:Brookfield Corporation (BN)\nFecha de PAGO: 2026-09-14\nCantidad: 360 acciones\nDiv x Acc: 0.0700 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 16.13 EUR\nBruto: 23.04 EUR\nRet. Origen (30.0%): -6.91 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (16.13€) – Brookfield Corporation
+DESCRIPTION:Brookfield Corporation (BN)\nFecha de PAGO: 2026-09-14\nCantidad: 360 acciones\nDiv x Acc: 0.0700 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 16.20 EUR\nBruto: 23.14 EUR\nRet. Origen (30.0%): -6.94 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (16.20€) – Brookfield Corporation
 UID:BN-green-2026-09-14@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261001
 CATEGORIES:green
-DESCRIPTION:BRITISH AMERICAN TOBACCO PLC OR (BATS.L)\nFecha de PAGO: 2026-10-01\nCantidad: 330 acciones\nDiv x Acc: 0.6126 GBP\n--- Cálculo en EUR (FX: 1.1976) ---\nNETO: 196.10 EUR\nBruto: 242.10 EUR\nRet. Origen (0.0%): -0.00 EUR\nRet. España (dif): -46.00 EUR
-SUMMARY:💵Div (196.10€) – BRITISH AMERICAN TOBACCO PLC OR
+DESCRIPTION:BRITISH AMERICAN TOBACCO PLC OR (BATS.L)\nFecha de PAGO: 2026-10-01\nCantidad: 330 acciones\nDiv x Acc: 0.6126 GBP\n--- Cálculo en EUR (FX: 1.1980) ---\nNETO: 196.17 EUR\nBruto: 242.18 EUR\nRet. Origen (0.0%): -0.00 EUR\nRet. España (dif): -46.01 EUR
+SUMMARY:💵Div (196.17€) – BRITISH AMERICAN TOBACCO PLC OR
 UID:BATS.L-green-2026-10-01@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260910
 CATEGORIES:green
-DESCRIPTION:JPMORGAN ETFS (IRELAND) ICAV JP (JEQP.L)\nFecha de PAGO: 2026-09-10\nCantidad: 450 acciones\nDiv x Acc: 0.1942 GBP\n--- Cálculo en EUR (FX: 1.1976) ---\nNETO: 84.77 EUR\nBruto: 104.66 EUR\nRet. Origen (0.0%): -0.00 EUR\nRet. España (dif): -19.88 EUR
-SUMMARY:💵Div (84.77€) – JPMORGAN ETFS (IRELAND) ICAV JP
+DESCRIPTION:JPMORGAN ETFS (IRELAND) ICAV JP (JEQP.L)\nFecha de PAGO: 2026-09-10\nCantidad: 450 acciones\nDiv x Acc: 0.1942 GBP\n--- Cálculo en EUR (FX: 1.1980) ---\nNETO: 84.80 EUR\nBruto: 104.69 EUR\nRet. Origen (0.0%): -0.00 EUR\nRet. España (dif): -19.89 EUR
+SUMMARY:💵Div (84.80€) – JPMORGAN ETFS (IRELAND) ICAV JP
 UID:JEQP.L-green-2026-09-10@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261215
 CATEGORIES:green
-DESCRIPTION:NextEra Energy\, Inc. (NEE)\nFecha de PAGO: 2026-12-15\nCantidad: 152 acciones\nDiv x Acc: 0.6230 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 60.61 EUR\nBruto: 86.58 EUR\nRet. Origen (30.0%): -25.97 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (60.61€) – NextEra Energy\, Inc.
+DESCRIPTION:NextEra Energy\, Inc. (NEE)\nFecha de PAGO: 2026-12-15\nCantidad: 152 acciones\nDiv x Acc: 0.6230 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 60.87 EUR\nBruto: 86.96 EUR\nRet. Origen (30.0%): -26.09 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (60.87€) – NextEra Energy\, Inc.
 UID:NEE-green-2026-12-15@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261008
 CATEGORIES:green
-DESCRIPTION:JPMORGAN ETFS (IRELAND) ICAV JP (JEPG.L)\nFecha de PAGO: 2026-10-08\nCantidad: 400 acciones\nDiv x Acc: 0.0012 GBP\n--- Cálculo en EUR (FX: 1.1976) ---\nNETO: 0.46 EUR\nBruto: 0.57 EUR\nRet. Origen (0.0%): -0.00 EUR\nRet. España (dif): -0.11 EUR
+DESCRIPTION:JPMORGAN ETFS (IRELAND) ICAV JP (JEPG.L)\nFecha de PAGO: 2026-10-08\nCantidad: 400 acciones\nDiv x Acc: 0.0012 GBP\n--- Cálculo en EUR (FX: 1.1980) ---\nNETO: 0.46 EUR\nBruto: 0.57 EUR\nRet. Origen (0.0%): -0.00 EUR\nRet. España (dif): -0.11 EUR
 SUMMARY:💵Div (0.46€) – JPMORGAN ETFS (IRELAND) ICAV JP
 UID:JEPG.L-green-2026-10-08@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261030
 CATEGORIES:green
-DESCRIPTION:Realty Income Corporation (O)\nFecha de PAGO: 2026-10-30\nCantidad: 200 acciones\nDiv x Acc: 0.2720 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 34.82 EUR\nBruto: 49.74 EUR\nRet. Origen (30.0%): -14.92 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (34.82€) – Realty Income Corporation
+DESCRIPTION:Realty Income Corporation (O)\nFecha de PAGO: 2026-10-30\nCantidad: 200 acciones\nDiv x Acc: 0.2720 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 34.97 EUR\nBruto: 49.95 EUR\nRet. Origen (30.0%): -14.99 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (34.97€) – Realty Income Corporation
 UID:O-green-2026-10-30@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
@@ -130,50 +130,50 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261208
 CATEGORIES:green
-DESCRIPTION:Johnson & Johnson (JNJ)\nFecha de PAGO: 2026-12-08\nCantidad: 87 acciones\nDiv x Acc: 1.3400 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 74.61 EUR\nBruto: 106.59 EUR\nRet. Origen (30.0%): -31.98 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (74.61€) – Johnson & Johnson
+DESCRIPTION:Johnson & Johnson (JNJ)\nFecha de PAGO: 2026-12-08\nCantidad: 87 acciones\nDiv x Acc: 1.3400 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 74.94 EUR\nBruto: 107.05 EUR\nRet. Origen (30.0%): -32.12 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (74.94€) – Johnson & Johnson
 UID:JNJ-green-2026-12-08@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260921
 CATEGORIES:green
-DESCRIPTION:Meta Platforms\, Inc. (META)\nFecha de PAGO: 2026-09-21\nCantidad: 25 acciones\nDiv x Acc: 0.5250 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 8.40 EUR\nBruto: 12.00 EUR\nRet. Origen (30.0%): -3.60 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (8.40€) – Meta Platforms\, Inc.
+DESCRIPTION:Meta Platforms\, Inc. (META)\nFecha de PAGO: 2026-09-21\nCantidad: 25 acciones\nDiv x Acc: 0.5250 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 8.44 EUR\nBruto: 12.05 EUR\nRet. Origen (30.0%): -3.62 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (8.44€) – Meta Platforms\, Inc.
 UID:META-green-2026-09-21@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261231
 CATEGORIES:green
-DESCRIPTION:Simon Property Group\, Inc. (SPG)\nFecha de PAGO: 2026-12-31\nCantidad: 100 acciones\nDiv x Acc: 2.2500 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 144.00 EUR\nBruto: 205.72 EUR\nRet. Origen (30.0%): -61.72 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (144.00€) – Simon Property Group\, Inc.
+DESCRIPTION:Simon Property Group\, Inc. (SPG)\nFecha de PAGO: 2026-12-31\nCantidad: 100 acciones\nDiv x Acc: 2.2500 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 144.63 EUR\nBruto: 206.61 EUR\nRet. Origen (30.0%): -61.98 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (144.63€) – Simon Property Group\, Inc.
 UID:SPG-green-2026-12-31@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261116
 CATEGORIES:green
-DESCRIPTION:The Hershey Company (HSY)\nFecha de PAGO: 2026-11-16\nCantidad: 80 acciones\nDiv x Acc: 1.4520 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 74.34 EUR\nBruto: 106.21 EUR\nRet. Origen (30.0%): -31.86 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (74.34€) – The Hershey Company
+DESCRIPTION:The Hershey Company (HSY)\nFecha de PAGO: 2026-11-16\nCantidad: 80 acciones\nDiv x Acc: 1.4520 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 74.67 EUR\nBruto: 106.67 EUR\nRet. Origen (30.0%): -32.00 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (74.67€) – The Hershey Company
 UID:HSY-green-2026-11-16@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261102
 CATEGORIES:green
-DESCRIPTION:Blackstone Inc. (BX)\nFecha de PAGO: 2026-11-02\nCantidad: 80 acciones\nDiv x Acc: 1.1200 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 57.35 EUR\nBruto: 81.92 EUR\nRet. Origen (30.0%): -24.58 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (57.35€) – Blackstone Inc.
+DESCRIPTION:Blackstone Inc. (BX)\nFecha de PAGO: 2026-11-02\nCantidad: 80 acciones\nDiv x Acc: 1.1200 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 57.59 EUR\nBruto: 82.28 EUR\nRet. Origen (30.0%): -24.68 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (57.59€) – Blackstone Inc.
 UID:BX-green-2026-11-02@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260915
 CATEGORIES:green
-DESCRIPTION:Altria Group\, Inc. (MO)\nFecha de PAGO: 2026-09-15\nCantidad: 180 acciones\nDiv x Acc: 1.1100 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 127.88 EUR\nBruto: 182.68 EUR\nRet. Origen (30.0%): -54.80 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (127.88€) – Altria Group\, Inc.
+DESCRIPTION:Altria Group\, Inc. (MO)\nFecha de PAGO: 2026-09-15\nCantidad: 180 acciones\nDiv x Acc: 1.1100 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 128.43 EUR\nBruto: 183.47 EUR\nRet. Origen (30.0%): -55.04 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (128.43€) – Altria Group\, Inc.
 UID:MO-green-2026-09-15@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261102
 CATEGORIES:green
-DESCRIPTION:CVS Health Corporation (CVS)\nFecha de PAGO: 2026-11-02\nCantidad: 135 acciones\nDiv x Acc: 0.6650 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 57.46 EUR\nBruto: 82.08 EUR\nRet. Origen (30.0%): -24.62 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (57.46€) – CVS Health Corporation
+DESCRIPTION:CVS Health Corporation (CVS)\nFecha de PAGO: 2026-11-02\nCantidad: 135 acciones\nDiv x Acc: 0.6650 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 57.71 EUR\nBruto: 82.44 EUR\nRet. Origen (30.0%): -24.73 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (57.71€) – CVS Health Corporation
 UID:CVS-green-2026-11-02@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
@@ -186,169 +186,176 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261112
 CATEGORIES:green
-DESCRIPTION:JPMORGAN ETFS (IRELAND) ICAV JP (JEQP.L)\nFecha de PAGO: 2026-11-12\nCantidad: 450 acciones\nDiv x Acc: 0.2078 GBP\n--- Cálculo en EUR (FX: 1.1976) ---\nNETO: 90.72 EUR\nBruto: 112.00 EUR\nRet. Origen (0.0%): -0.00 EUR\nRet. España (dif): -21.28 EUR
-SUMMARY:💵Div (90.72€) – JPMORGAN ETFS (IRELAND) ICAV JP
+DESCRIPTION:JPMORGAN ETFS (IRELAND) ICAV JP (JEQP.L)\nFecha de PAGO: 2026-11-12\nCantidad: 450 acciones\nDiv x Acc: 0.2078 GBP\n--- Cálculo en EUR (FX: 1.1980) ---\nNETO: 90.75 EUR\nBruto: 112.03 EUR\nRet. Origen (0.0%): -0.00 EUR\nRet. España (dif): -21.29 EUR
+SUMMARY:💵Div (90.75€) – JPMORGAN ETFS (IRELAND) ICAV JP
 UID:JEQP.L-green-2026-11-12@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261229
 CATEGORIES:green
-DESCRIPTION:T. Rowe Price Group\, Inc. (TROW)\nFecha de PAGO: 2026-12-29\nCantidad: 100 acciones\nDiv x Acc: 1.3000 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 83.20 EUR\nBruto: 118.86 EUR\nRet. Origen (30.0%): -35.66 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (83.20€) – T. Rowe Price Group\, Inc.
+DESCRIPTION:T. Rowe Price Group\, Inc. (TROW)\nFecha de PAGO: 2026-12-29\nCantidad: 100 acciones\nDiv x Acc: 1.3000 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 83.56 EUR\nBruto: 119.37 EUR\nRet. Origen (30.0%): -35.81 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (83.56€) – T. Rowe Price Group\, Inc.
 UID:TROW-green-2026-12-29@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260910
 CATEGORIES:green
-DESCRIPTION:JPMORGAN ETFS (IRELAND) ICAV JP (JEPG.L)\nFecha de PAGO: 2026-09-10\nCantidad: 400 acciones\nDiv x Acc: 0.0015 GBP\n--- Cálculo en EUR (FX: 1.1976) ---\nNETO: 0.56 EUR\nBruto: 0.70 EUR\nRet. Origen (0.0%): -0.00 EUR\nRet. España (dif): -0.13 EUR
+DESCRIPTION:JPMORGAN ETFS (IRELAND) ICAV JP (JEPG.L)\nFecha de PAGO: 2026-09-10\nCantidad: 400 acciones\nDiv x Acc: 0.0015 GBP\n--- Cálculo en EUR (FX: 1.1980) ---\nNETO: 0.56 EUR\nBruto: 0.70 EUR\nRet. Origen (0.0%): -0.00 EUR\nRet. España (dif): -0.13 EUR
 SUMMARY:💵Div (0.56€) – JPMORGAN ETFS (IRELAND) ICAV JP
 UID:JEPG.L-green-2026-09-10@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260909
 CATEGORIES:green
-DESCRIPTION:Simon Property Group\, Inc. (SPG)\nFecha de PAGO: 2026-09-09\nCantidad: 100 acciones\nDiv x Acc: 2.2500 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 144.00 EUR\nBruto: 205.72 EUR\nRet. Origen (30.0%): -61.72 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (144.00€) – Simon Property Group\, Inc.
+DESCRIPTION:Simon Property Group\, Inc. (SPG)\nFecha de PAGO: 2026-09-09\nCantidad: 100 acciones\nDiv x Acc: 2.2500 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 144.63 EUR\nBruto: 206.61 EUR\nRet. Origen (30.0%): -61.98 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (144.63€) – Simon Property Group\, Inc.
 UID:SPG-green-2026-09-09@mi.calendario.financiero.v2
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261130
+CATEGORIES:green
+DESCRIPTION:Realty Income Corporation (O)\nFecha de PAGO: 2026-11-30\nCantidad: 200 acciones\nDiv x Acc: 0.2740 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 35.22 EUR\nBruto: 50.32 EUR\nRet. Origen (30.0%): -15.10 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (35.22€) – Realty Income Corporation
+UID:O-green-2026-11-30@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261215
 CATEGORIES:green
-DESCRIPTION:Realty Income Corporation (O)\nFecha de PAGO: 2026-12-15\nCantidad: 200 acciones\nDiv x Acc: 0.2720 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 34.82 EUR\nBruto: 49.74 EUR\nRet. Origen (30.0%): -14.92 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (34.82€) – Realty Income Corporation
+DESCRIPTION:Realty Income Corporation (O)\nFecha de PAGO: 2026-12-15\nCantidad: 200 acciones\nDiv x Acc: 0.2740 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 35.22 EUR\nBruto: 50.32 EUR\nRet. Origen (30.0%): -15.10 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (35.22€) – Realty Income Corporation
 UID:O-green-2026-12-15@mi.calendario.financiero.v2
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260831
-CATEGORIES:green
-DESCRIPTION:Realty Income Corporation (O)\nFecha de PAGO: 2026-08-31\nCantidad: 200 acciones\nDiv x Acc: 0.2710 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 34.69 EUR\nBruto: 49.56 EUR\nRet. Origen (30.0%): -14.87 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (34.69€) – Realty Income Corporation
-UID:O-green-2026-08-31@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261218
 CATEGORIES:green
-DESCRIPTION:Molson Coors Beverage Company (TAP)\nFecha de PAGO: 2026-12-18\nCantidad: 150 acciones\nDiv x Acc: 0.4800 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 46.08 EUR\nBruto: 65.83 EUR\nRet. Origen (30.0%): -19.75 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (46.08€) – Molson Coors Beverage Company
+DESCRIPTION:Molson Coors Beverage Company (TAP)\nFecha de PAGO: 2026-12-18\nCantidad: 150 acciones\nDiv x Acc: 0.4800 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 46.28 EUR\nBruto: 66.12 EUR\nRet. Origen (30.0%): -19.83 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (46.28€) – Molson Coors Beverage Company
 UID:TAP-green-2026-12-18@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260904
 CATEGORIES:green
-DESCRIPTION:PayPal Holdings\, Inc. (PYPL)\nFecha de PAGO: 2026-09-04\nCantidad: 350 acciones\nDiv x Acc: 0.1400 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 31.36 EUR\nBruto: 44.80 EUR\nRet. Origen (30.0%): -13.44 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (31.36€) – PayPal Holdings\, Inc.
+DESCRIPTION:PayPal Holdings\, Inc. (PYPL)\nFecha de PAGO: 2026-09-04\nCantidad: 350 acciones\nDiv x Acc: 0.1400 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 31.50 EUR\nBruto: 44.99 EUR\nRet. Origen (30.0%): -13.50 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (31.50€) – PayPal Holdings\, Inc.
 UID:PYPL-green-2026-09-04@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260929
 CATEGORIES:green
-DESCRIPTION:Brookfield Corporation (BN)\nFecha de PAGO: 2026-09-29\nCantidad: 360 acciones\nDiv x Acc: 0.0700 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 16.13 EUR\nBruto: 23.04 EUR\nRet. Origen (30.0%): -6.91 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (16.13€) – Brookfield Corporation
+DESCRIPTION:Brookfield Corporation (BN)\nFecha de PAGO: 2026-09-29\nCantidad: 360 acciones\nDiv x Acc: 0.0700 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 16.20 EUR\nBruto: 23.14 EUR\nRet. Origen (30.0%): -6.94 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (16.20€) – Brookfield Corporation
 UID:BN-green-2026-09-29@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261022
 CATEGORIES:green
-DESCRIPTION:CVS Health Corporation (CVS)\nFecha de PAGO: 2026-10-22\nCantidad: 135 acciones\nDiv x Acc: 0.6650 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 57.46 EUR\nBruto: 82.08 EUR\nRet. Origen (30.0%): -24.62 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (57.46€) – CVS Health Corporation
+DESCRIPTION:CVS Health Corporation (CVS)\nFecha de PAGO: 2026-10-22\nCantidad: 135 acciones\nDiv x Acc: 0.6650 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 57.71 EUR\nBruto: 82.44 EUR\nRet. Origen (30.0%): -24.73 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (57.71€) – CVS Health Corporation
 UID:CVS-green-2026-10-22@mi.calendario.financiero.v2
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270301
+CATEGORIES:green
+DESCRIPTION:Petroleo Brasileiro S.A. Petrob (PBR-A)\nFecha de PAGO: 2027-03-01\nCantidad: 1000 acciones\nDiv x Acc: 0.5300 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 394.21 EUR\nBruto: 486.68 EUR\nRet. Origen (15.0%): -73.00 EUR\nRet. España (dif): -19.47 EUR
+SUMMARY:💵Div (394.21€) – Petroleo Brasileiro S.A. Petrob
+UID:PBR-A-green-2027-03-01@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261210
 CATEGORIES:green
-DESCRIPTION:Microsoft Corporation (MSFT)\nFecha de PAGO: 2026-12-10\nCantidad: 30 acciones\nDiv x Acc: 0.9800 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 18.82 EUR\nBruto: 26.88 EUR\nRet. Origen (30.0%): -8.06 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (18.82€) – Microsoft Corporation
+DESCRIPTION:Microsoft Corporation (MSFT)\nFecha de PAGO: 2026-12-10\nCantidad: 30 acciones\nDiv x Acc: 0.9800 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 18.90 EUR\nBruto: 27.00 EUR\nRet. Origen (30.0%): -8.10 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (18.90€) – Microsoft Corporation
 UID:MSFT-green-2026-12-10@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260930
 CATEGORIES:green
-DESCRIPTION:American Tower Corporation (REI (AMT)\nFecha de PAGO: 2026-09-30\nCantidad: 41 acciones\nDiv x Acc: 1.7900 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 46.97 EUR\nBruto: 67.10 EUR\nRet. Origen (30.0%): -20.13 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (46.97€) – American Tower Corporation (REI
+DESCRIPTION:American Tower Corporation (REI (AMT)\nFecha de PAGO: 2026-09-30\nCantidad: 41 acciones\nDiv x Acc: 1.7900 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 47.17 EUR\nBruto: 67.39 EUR\nRet. Origen (30.0%): -20.22 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (47.17€) – American Tower Corporation (REI
 UID:AMT-green-2026-09-30@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261009
 CATEGORIES:green
-DESCRIPTION:Verizon Communications Inc. (VZ)\nFecha de PAGO: 2026-10-09\nCantidad: 230 acciones\nDiv x Acc: 0.7080 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 104.22 EUR\nBruto: 148.89 EUR\nRet. Origen (30.0%): -44.67 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (104.22€) – Verizon Communications Inc.
+DESCRIPTION:Verizon Communications Inc. (VZ)\nFecha de PAGO: 2026-10-09\nCantidad: 230 acciones\nDiv x Acc: 0.7080 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 104.67 EUR\nBruto: 149.53 EUR\nRet. Origen (30.0%): -44.86 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (104.67€) – Verizon Communications Inc.
 UID:VZ-green-2026-10-09@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261215
 CATEGORIES:green
-DESCRIPTION:The Hershey Company (HSY)\nFecha de PAGO: 2026-12-15\nCantidad: 80 acciones\nDiv x Acc: 1.4520 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 74.34 EUR\nBruto: 106.21 EUR\nRet. Origen (30.0%): -31.86 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (74.34€) – The Hershey Company
+DESCRIPTION:The Hershey Company (HSY)\nFecha de PAGO: 2026-12-15\nCantidad: 80 acciones\nDiv x Acc: 1.4520 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 74.67 EUR\nBruto: 106.67 EUR\nRet. Origen (30.0%): -32.00 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (74.67€) – The Hershey Company
 UID:HSY-green-2026-12-15@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261015
 CATEGORIES:green
-DESCRIPTION:DIAGEO PLC ORD 28 101/108P (DGE.L)\nFecha de PAGO: 2026-10-15\nCantidad: 545 acciones\nDiv x Acc: 0.2275 GBP\n--- Cálculo en EUR (FX: 1.1976) ---\nNETO: 120.27 EUR\nBruto: 148.49 EUR\nRet. Origen (0.0%): -0.00 EUR\nRet. España (dif): -28.21 EUR
-SUMMARY:💵Div (120.27€) – DIAGEO PLC ORD 28 101/108P
+DESCRIPTION:DIAGEO PLC ORD 28 101/108P (DGE.L)\nFecha de PAGO: 2026-10-15\nCantidad: 545 acciones\nDiv x Acc: 0.2275 GBP\n--- Cálculo en EUR (FX: 1.1980) ---\nNETO: 120.31 EUR\nBruto: 148.53 EUR\nRet. Origen (0.0%): -0.00 EUR\nRet. España (dif): -28.22 EUR
+SUMMARY:💵Div (120.31€) – DIAGEO PLC ORD 28 101/108P
 UID:DGE.L-green-2026-10-15@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261112
 CATEGORIES:green
-DESCRIPTION:JPMORGAN ETFS (IRELAND) ICAV JP (JEPG.L)\nFecha de PAGO: 2026-11-12\nCantidad: 400 acciones\nDiv x Acc: 0.0017 GBP\n--- Cálculo en EUR (FX: 1.1976) ---\nNETO: 0.67 EUR\nBruto: 0.82 EUR\nRet. Origen (0.0%): -0.00 EUR\nRet. España (dif): -0.16 EUR
+DESCRIPTION:JPMORGAN ETFS (IRELAND) ICAV JP (JEPG.L)\nFecha de PAGO: 2026-11-12\nCantidad: 400 acciones\nDiv x Acc: 0.0017 GBP\n--- Cálculo en EUR (FX: 1.1980) ---\nNETO: 0.67 EUR\nBruto: 0.82 EUR\nRet. Origen (0.0%): -0.00 EUR\nRet. España (dif): -0.16 EUR
 SUMMARY:💵Div (0.67€) – JPMORGAN ETFS (IRELAND) ICAV JP
 UID:JEPG.L-green-2026-11-12@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261020
 CATEGORIES:green
-DESCRIPTION:American Tower Corporation (REI (AMT)\nFecha de PAGO: 2026-10-20\nCantidad: 41 acciones\nDiv x Acc: 1.7900 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 46.97 EUR\nBruto: 67.10 EUR\nRet. Origen (30.0%): -20.13 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (46.97€) – American Tower Corporation (REI
+DESCRIPTION:American Tower Corporation (REI (AMT)\nFecha de PAGO: 2026-10-20\nCantidad: 41 acciones\nDiv x Acc: 1.7900 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 47.17 EUR\nBruto: 67.39 EUR\nRet. Origen (30.0%): -20.22 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (47.17€) – American Tower Corporation (REI
 UID:AMT-green-2026-10-20@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261029
 CATEGORIES:green
-DESCRIPTION:Industria de Diseño Textil\, S.A. (ITX.MC)\nFecha de PAGO: 2026-10-29\nCantidad: 228 acciones\nDiv x Acc: 0.8750 EUR\n--- Cálculo en EUR (FX: 1.0000) ---\nNETO: 161.59 EUR\nBruto: 199.50 EUR\nRet. Origen (19.0%): -37.91 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (161.59€) – Industria de Diseño Textil\, S.A.
+DESCRIPTION:INDUSTRIA DE DISE...O TEXTIL S. (ITX.MC)\nFecha de PAGO: 2026-10-29\nCantidad: 228 acciones\nDiv x Acc: 0.8750 EUR\n--- Cálculo en EUR (FX: 1.0000) ---\nNETO: 161.59 EUR\nBruto: 199.50 EUR\nRet. Origen (19.0%): -37.91 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (161.59€) – INDUSTRIA DE DISE...O TEXTIL S.
 UID:ITX.MC-green-2026-10-29@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270115
 CATEGORIES:green
-DESCRIPTION:Blackstone Mortgage Trust\, Inc. (BXMT)\nFecha de PAGO: 2027-01-15\nCantidad: 310 acciones\nDiv x Acc: 0.4700 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 93.25 EUR\nBruto: 133.22 EUR\nRet. Origen (30.0%): -39.96 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (93.25€) – Blackstone Mortgage Trust\, Inc.
+DESCRIPTION:Blackstone Mortgage Trust\, Inc. (BXMT)\nFecha de PAGO: 2027-01-15\nCantidad: 310 acciones\nDiv x Acc: 0.4700 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 93.65 EUR\nBruto: 133.79 EUR\nRet. Origen (30.0%): -40.14 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (93.65€) – Blackstone Mortgage Trust\, Inc.
 UID:BXMT-green-2027-01-15@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261224
 CATEGORIES:green
-DESCRIPTION:PayPal Holdings\, Inc. (PYPL)\nFecha de PAGO: 2026-12-24\nCantidad: 350 acciones\nDiv x Acc: 0.1400 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 31.36 EUR\nBruto: 44.80 EUR\nRet. Origen (30.0%): -13.44 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (31.36€) – PayPal Holdings\, Inc.
+DESCRIPTION:PayPal Holdings\, Inc. (PYPL)\nFecha de PAGO: 2026-12-24\nCantidad: 350 acciones\nDiv x Acc: 0.1400 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 31.50 EUR\nBruto: 44.99 EUR\nRet. Origen (30.0%): -13.50 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (31.50€) – PayPal Holdings\, Inc.
 UID:PYPL-green-2026-12-24@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261009
 CATEGORIES:green
-DESCRIPTION:Altria Group\, Inc. (MO)\nFecha de PAGO: 2026-10-09\nCantidad: 180 acciones\nDiv x Acc: 1.1100 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 127.88 EUR\nBruto: 182.68 EUR\nRet. Origen (30.0%): -54.80 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (127.88€) – Altria Group\, Inc.
+DESCRIPTION:Altria Group\, Inc. (MO)\nFecha de PAGO: 2026-10-09\nCantidad: 180 acciones\nDiv x Acc: 1.1100 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 128.43 EUR\nBruto: 183.47 EUR\nRet. Origen (30.0%): -55.04 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (128.43€) – Altria Group\, Inc.
 UID:MO-green-2026-10-09@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260930
 CATEGORIES:green
-DESCRIPTION:Blackstone Mortgage Trust\, Inc. (BXMT)\nFecha de PAGO: 2026-09-30\nCantidad: 310 acciones\nDiv x Acc: 0.4700 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 93.25 EUR\nBruto: 133.22 EUR\nRet. Origen (30.0%): -39.96 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (93.25€) – Blackstone Mortgage Trust\, Inc.
+DESCRIPTION:Blackstone Mortgage Trust\, Inc. (BXMT)\nFecha de PAGO: 2026-09-30\nCantidad: 310 acciones\nDiv x Acc: 0.4700 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 93.65 EUR\nBruto: 133.79 EUR\nRet. Origen (30.0%): -40.14 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (93.65€) – Blackstone Mortgage Trust\, Inc.
 UID:BXMT-green-2026-09-30@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261127
 CATEGORIES:green
-DESCRIPTION:NextEra Energy\, Inc. (NEE)\nFecha de PAGO: 2026-11-27\nCantidad: 152 acciones\nDiv x Acc: 0.6230 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 60.61 EUR\nBruto: 86.58 EUR\nRet. Origen (30.0%): -25.97 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (60.61€) – NextEra Energy\, Inc.
+DESCRIPTION:NextEra Energy\, Inc. (NEE)\nFecha de PAGO: 2026-11-27\nCantidad: 152 acciones\nDiv x Acc: 0.6230 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 60.87 EUR\nBruto: 86.96 EUR\nRet. Origen (30.0%): -26.09 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (60.87€) – NextEra Energy\, Inc.
 UID:NEE-green-2026-11-27@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261119
 CATEGORIES:green
-DESCRIPTION:Microsoft Corporation (MSFT)\nFecha de PAGO: 2026-11-19\nCantidad: 30 acciones\nDiv x Acc: 0.9800 USD\n--- Cálculo en EUR (FX: 0.9143) ---\nNETO: 18.82 EUR\nBruto: 26.88 EUR\nRet. Origen (30.0%): -8.06 EUR\nRet. España (dif): -0.00 EUR
-SUMMARY:💵Div (18.82€) – Microsoft Corporation
+DESCRIPTION:Microsoft Corporation (MSFT)\nFecha de PAGO: 2026-11-19\nCantidad: 30 acciones\nDiv x Acc: 0.9800 USD\n--- Cálculo en EUR (FX: 0.9183) ---\nNETO: 18.90 EUR\nBruto: 27.00 EUR\nRet. Origen (30.0%): -8.10 EUR\nRet. España (dif): -0.00 EUR
+SUMMARY:💵Div (18.90€) – Microsoft Corporation
 UID:MSFT-green-2026-11-19@mi.calendario.financiero.v2
 END:VEVENT
 END:VCALENDAR
