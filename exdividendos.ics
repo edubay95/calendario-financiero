@@ -23,6 +23,13 @@ SUMMARY:📅Ex-Div – CVS Health Corporation
 UID:CVS-orange-2026-10-22@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270218
+CATEGORIES:orange
+DESCRIPTION:Microsoft Corporation (MSFT)\nFecha Ex-Dividendo (corte): 2027-02-18
+SUMMARY:📅Ex-Div – Microsoft Corporation
+UID:MSFT-orange-2027-02-18@mi.calendario.financiero.v2
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260910
 CATEGORIES:orange
 DESCRIPTION:JPMORGAN ETFS (IRELAND) ICAV JP (JEQP.L)\nFecha Ex-Dividendo (corte): 2026-09-10
@@ -252,13 +259,6 @@ CATEGORIES:orange
 DESCRIPTION:JPMORGAN ETFS (IRELAND) ICAV JP (JEQP.L)\nFecha Ex-Dividendo (corte): 2026-10-08
 SUMMARY:📅Ex-Div – JPMORGAN ETFS (IRELAND) ICAV JP
 UID:JEQP.L-orange-2026-10-08@mi.calendario.financiero.v2
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260904
-CATEGORIES:orange
-DESCRIPTION:PayPal Holdings\, Inc. (PYPL)\nFecha Ex-Dividendo (corte): 2026-09-04
-SUMMARY:📅Ex-Div – PayPal Holdings\, Inc.
-UID:PYPL-orange-2026-09-04@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260930
