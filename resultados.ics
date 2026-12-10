@@ -296,6 +296,13 @@ SUMMARY:💰Result – Realty Income Corporation
 UID:O-blue-2027-02-23@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270310
+CATEGORIES:blue
+DESCRIPTION:INDUSTRIA DE DISE...O TEXTIL S. (ITX.MC)\nFecha de resultados: 2027-03-10
+SUMMARY:💰Result – INDUSTRIA DE DISE...O TEXTIL S.
+UID:ITX.MC-blue-2027-03-10@mi.calendario.financiero.v2
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270211
 CATEGORIES:blue
 DESCRIPTION:Brookfield Corporation Ltd. (BN)\nFecha de resultados: 2027-02-11
