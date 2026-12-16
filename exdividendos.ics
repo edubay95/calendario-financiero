@@ -107,13 +107,6 @@ SUMMARY:📅Ex-Div – Johnson & Johnson
 UID:JNJ-orange-2026-11-24@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260915
-CATEGORIES:orange
-DESCRIPTION:T. Rowe Price Group\, Inc. (TROW)\nFecha Ex-Dividendo (corte): 2026-09-15
-SUMMARY:📅Ex-Div – T. Rowe Price Group\, Inc.
-UID:TROW-orange-2026-09-15@mi.calendario.financiero.v2
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261216
 CATEGORIES:orange
 DESCRIPTION:Brookfield Corporation Ltd. (BN)\nFecha Ex-Dividendo (corte): 2026-12-16
@@ -161,13 +154,6 @@ CATEGORIES:orange
 DESCRIPTION:NextEra Energy\, Inc. (NEE)\nFecha Ex-Dividendo (corte): 2026-11-27
 SUMMARY:📅Ex-Div – NextEra Energy\, Inc.
 UID:NEE-orange-2026-11-27@mi.calendario.financiero.v2
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260915
-CATEGORIES:orange
-DESCRIPTION:Altria Group\, Inc. (MO)\nFecha Ex-Dividendo (corte): 2026-09-15
-SUMMARY:📅Ex-Div – Altria Group\, Inc.
-UID:MO-orange-2026-09-15@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260921
