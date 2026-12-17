@@ -144,8 +144,8 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261201
 CATEGORIES:blue
-DESCRIPTION:INDUSTRIA DE DISE...O TEXTIL S. (ITX.MC)\nFecha de resultados: 2026-12-01
-SUMMARY:💰Result – INDUSTRIA DE DISE...O TEXTIL S.
+DESCRIPTION:Industria de Diseño Textil\, S.A. (ITX.MC)\nFecha de resultados: 2026-12-01
+SUMMARY:💰Result – Industria de Diseño Textil\, S.A.
 UID:ITX.MC-blue-2026-12-01@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
@@ -298,8 +298,8 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270310
 CATEGORIES:blue
-DESCRIPTION:INDUSTRIA DE DISE...O TEXTIL S. (ITX.MC)\nFecha de resultados: 2027-03-10
-SUMMARY:💰Result – INDUSTRIA DE DISE...O TEXTIL S.
+DESCRIPTION:Industria de Diseño Textil\, S.A. (ITX.MC)\nFecha de resultados: 2027-03-10
+SUMMARY:💰Result – Industria de Diseño Textil\, S.A.
 UID:ITX.MC-blue-2027-03-10@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
@@ -329,13 +329,6 @@ CATEGORIES:blue
 DESCRIPTION:CVS Health Corporation (CVS)\nFecha de resultados: 2026-11-04
 SUMMARY:💰Result – CVS Health Corporation
 UID:CVS-blue-2026-11-04@mi.calendario.financiero.v2
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270225
-CATEGORIES:blue
-DESCRIPTION:REDEIA CORPORACION\, S.A. (RED.MC)\nFecha de resultados: 2027-02-25
-SUMMARY:💰Result – REDEIA CORPORACION\, S.A.
-UID:RED.MC-blue-2027-02-25@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261027
@@ -368,16 +361,16 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270128
 CATEGORIES:blue
-DESCRIPTION:Altria Group\, Inc. (MO)\nFecha de resultados: 2027-01-28
-SUMMARY:💰Result – Altria Group\, Inc.
-UID:MO-blue-2027-01-28@mi.calendario.financiero.v2
+DESCRIPTION:Robert Half Inc. (RHI)\nFecha de resultados: 2027-01-28
+SUMMARY:💰Result – Robert Half Inc.
+UID:RHI-blue-2027-01-28@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270128
 CATEGORIES:blue
-DESCRIPTION:Robert Half Inc. (RHI)\nFecha de resultados: 2027-01-28
-SUMMARY:💰Result – Robert Half Inc.
-UID:RHI-blue-2027-01-28@mi.calendario.financiero.v2
+DESCRIPTION:Altria Group\, Inc. (MO)\nFecha de resultados: 2027-01-28
+SUMMARY:💰Result – Altria Group\, Inc.
+UID:MO-blue-2027-01-28@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261020
@@ -434,6 +427,13 @@ CATEGORIES:blue
 DESCRIPTION:ACS\,ACTIVIDADES DE CONSTRUCCION (ACS.MC)\nFecha de resultados: 2027-02-25
 SUMMARY:💰Result – ACS\,ACTIVIDADES DE CONSTRUCCION
 UID:ACS.MC-blue-2027-02-25@mi.calendario.financiero.v2
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270224
+CATEGORIES:blue
+DESCRIPTION:REDEIA CORPORACION\, S.A. (RED.MC)\nFecha de resultados: 2027-02-24
+SUMMARY:💰Result – REDEIA CORPORACION\, S.A.
+UID:RED.MC-blue-2027-02-24@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270225
