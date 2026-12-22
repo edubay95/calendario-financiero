@@ -156,13 +156,6 @@ SUMMARY:📅Ex-Div – NextEra Energy\, Inc.
 UID:NEE-orange-2026-11-27@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20260921
-CATEGORIES:orange
-DESCRIPTION:Meta Platforms\, Inc. (META)\nFecha Ex-Dividendo (corte): 2026-09-21
-SUMMARY:📅Ex-Div – Meta Platforms\, Inc.
-UID:META-orange-2026-09-21@mi.calendario.financiero.v2
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261130
 CATEGORIES:orange
 DESCRIPTION:Realty Income Corporation (O)\nFecha Ex-Dividendo (corte): 2026-11-30
