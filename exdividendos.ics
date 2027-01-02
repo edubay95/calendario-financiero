@@ -86,13 +86,6 @@ SUMMARY:📅Ex-Div – Realty Income Corporation
 UID:O-orange-2026-10-30@mi.calendario.financiero.v2
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261001
-CATEGORIES:orange
-DESCRIPTION:BRITISH AMERICAN TOBACCO PLC OR (BATS.L)\nFecha Ex-Dividendo (corte): 2026-10-01
-SUMMARY:📅Ex-Div – BRITISH AMERICAN TOBACCO PLC OR
-UID:BATS.L-orange-2026-10-01@mi.calendario.financiero.v2
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261229
 CATEGORIES:orange
 DESCRIPTION:American Tower Corporation (REI (AMT)\nFecha Ex-Dividendo (corte): 2026-12-29
